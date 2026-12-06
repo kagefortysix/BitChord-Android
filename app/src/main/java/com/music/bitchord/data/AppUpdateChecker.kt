@@ -54,7 +54,7 @@ object AppUpdateChecker {
     private const val CACHE_SUBDIR = "updates"
 
     private const val LATEST_RELEASE_URL =
-        "https://api.github.com/repos/kushagrasinghx/BitChord/releases/latest"
+        "https://api.github.com/repos/kagefortysix/BitChord-Android/releases/latest"
 
     private val json = Json { ignoreUnknownKeys = true }
 
@@ -297,24 +297,40 @@ object AppUpdateChecker {
     internal fun isExpectedPackage(archivePackage: String?, ownPackage: String): Boolean =
         archivePackage != null && archivePackage == ownPackage
 
-    /** A version split into its numeric dotted parts and whether it carries a "-suffix" (e.g. "-beta2"). */
-    private data class ParsedVersion(val parts: List<Int>, val isPreRelease: Boolean)
+    /**
+     * A version split into its numeric dotted parts, optional `-connect[.N]` fork revision,
+     * and whether it carries another pre-release "-suffix" (e.g. "-beta2").
+     */
+    private data class ParsedVersion(
+        val parts: List<Int>,
+        val connectRevision: Int,
+        val isPreRelease: Boolean,
+    )
 
     private fun parseVersion(raw: String): ParsedVersion {
-        val dash = raw.indexOf('-')
-        val base = if (dash >= 0) raw.substring(0, dash) else raw
-        return ParsedVersion(base.split(".").map { it.toIntOrNull() ?: 0 }, dash >= 0)
+        val trimmed = raw.removePrefix("v")
+        val dash = trimmed.indexOf('-')
+        if (dash < 0) {
+            return ParsedVersion(trimmed.split(".").map { it.toIntOrNull() ?: 0 }, 0, false)
+        }
+        val base = trimmed.substring(0, dash).split(".").map { it.toIntOrNull() ?: 0 }
+        val suffix = trimmed.substring(dash + 1)
+        return when {
+            suffix == "connect" -> ParsedVersion(base, connectRevision = 1, isPreRelease = false)
+            suffix.startsWith("connect.") -> {
+                val rev = suffix.substringAfter("connect.").toIntOrNull()?.coerceAtLeast(1) ?: 1
+                ParsedVersion(base, connectRevision = rev, isPreRelease = false)
+            }
+            else -> ParsedVersion(base, connectRevision = 0, isPreRelease = true)
+        }
     }
 
     /**
-     * Numeric, dot-separated comparison — "1.10" outranks "1.9" — with one
-     * extra rule: a "-betaN" build (see the debug build type's
-     * `versionNameSuffix` in app/build.gradle.kts) is treated as older than a
-     * plain release of the same numbers, since the beta by definition predates
-     * the tag it was testing toward. Without this, a beta and the release it
-     * matches compare equal and testers never get nudged onto the real build.
+     * Numeric, dot-separated comparison — "1.10" outranks "1.9" — with two extra rules:
+     * - a "-betaN" build is treated as older than a release of the same numbers;
+     * - `-connect` / `-connect.N` fork revisions compare numerically on the same base version.
      */
-    private fun isNewer(latest: String, current: String): Boolean {
+    internal fun isNewer(latest: String, current: String): Boolean {
         val l = parseVersion(latest)
         val c = parseVersion(current)
         for (i in 0 until maxOf(l.parts.size, c.parts.size)) {
@@ -322,6 +338,7 @@ object AppUpdateChecker {
             val b = c.parts.getOrElse(i) { 0 }
             if (a != b) return a > b
         }
-        return c.isPreRelease && !l.isPreRelease
+        if (c.isPreRelease != l.isPreRelease) return c.isPreRelease && !l.isPreRelease
+        return l.connectRevision > c.connectRevision
     }
 }

@@ -4,7 +4,9 @@ import com.music.bitchord.data.AppUpdateChecker
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.jsonObject
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class UpdateAssetSelectionTest {
@@ -48,5 +50,33 @@ class UpdateAssetSelectionTest {
         // A dev build offered the release APK.
         assertEquals(false, AppUpdateChecker.isExpectedPackage("com.music.bitchord", "com.dev.bitchord"))
         assertEquals(false, AppUpdateChecker.isExpectedPackage(null, "com.music.bitchord"))
+    }
+
+    @Test
+    fun `connect fork versions compare cleanly and select matching connect APKs`() {
+        assertFalse(AppUpdateChecker.isNewer("1.10.1-connect", "1.10.1-connect"))
+        assertTrue(AppUpdateChecker.isNewer("1.10.1-connect.2", "1.10.1-connect"))
+        assertTrue(AppUpdateChecker.isNewer("1.10.2-connect", "1.10.1-connect"))
+        assertFalse(AppUpdateChecker.isNewer("1.10.1-connect", "1.10.1-connect.2"))
+        assertFalse(AppUpdateChecker.isNewer("1.10.1-connect", "1.10.2-connect"))
+        assertTrue(AppUpdateChecker.isNewer("1.10.1-connect", "1.10.1-beta2"))
+        assertTrue(AppUpdateChecker.isNewer("1.10.1", "1.10.1-beta2"))
+
+        val connectRelease = Json.parseToJsonElement(
+            """
+            {"assets":[
+              {"name":"BitChord-v1.10.1-connect.apk","browser_download_url":"https://x/universal","state":"uploaded","digest":"sha256:${"a".repeat(64)}","size":100},
+              {"name":"BitChord-v1.10.1-connect_arm64-v8a.apk","browser_download_url":"https://x/arm64","state":"uploaded","digest":"sha256:${"b".repeat(64)}","size":70}
+            ]}
+            """.trimIndent(),
+        ).jsonObject
+        assertEquals(
+            "BitChord-v1.10.1-connect_arm64-v8a.apk",
+            AppUpdateChecker.selectUpdateApk(connectRelease, listOf("arm64-v8a"), "BitChord-")?.name,
+        )
+        assertEquals(
+            "BitChord-v1.10.1-connect.apk",
+            AppUpdateChecker.selectUpdateApk(connectRelease, listOf("x86_64"), "BitChord-")?.name,
+        )
     }
 }
