@@ -65,7 +65,7 @@ jobs:
 
       - name: Run LAN Connect unit tests
         run: |
-          ./gradlew :shared:jvmTest --tests "com.music.bitchord.data.connect.*" :app:testDevDebugUnitTest --tests "com.music.bitchord.playback.connect.*"
+          ./gradlew :shared:jvmTest --tests "com.music.bitchord.data.connect.*" :app:testDevDebugUnitTest --tests "com.music.bitchord.playback.connect.*" --tests "com.music.bitchord.playback.QueueOrderTimelineTest"
 
       - name: Build Signed Phone (+ Wear OS) and TV Prod Release APKs
         run: ./gradlew :app:assembleProdRelease :tv:assembleProdRelease
