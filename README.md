@@ -5,27 +5,26 @@
 
 <img src="Logo.png" alt="BitChord app icon" width="200" />
 
-# BitChord
+# BitChord Android (LAN Connect)
 
-### Aesthetic YouTube Music Client
-
-<br/>
-
-[![Latest release](https://img.shields.io/github/v/release/kushagrasinghx/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/releases)
-[![License](https://img.shields.io/github/license/kushagrasinghx/BitChord?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/kushagrasinghx/BitChord/total?style=for-the-badge&labelColor=0d1117)](https://github.com/kushagrasinghx/BitChord/releases)
-[![Listening now](https://api.bitchord.kushagrasingh.in/api/stats/live/badge.svg)](https://api.bitchord.kushagrasingh.in/api/stats/live)
+### Aesthetic YouTube Music Client · with PC LAN Remote Control
 
 <br/>
 
-[**Download**](#download) · [**Features**](#features) · [**Contributing**](#contributing) · [**Support**](#support) · [**Disclaimer**](#disclaimer)
+[![Latest release](https://img.shields.io/github/v/release/kagefortysix/BitChord-Android?style=for-the-badge&labelColor=0d1117)](https://github.com/kagefortysix/BitChord-Android/releases/latest)
+[![License](https://img.shields.io/github/license/kagefortysix/BitChord-Android?style=for-the-badge&labelColor=0d1117)](https://github.com/kagefortysix/BitChord-Android/blob/main/LICENSE)
+[![Downloads](https://img.shields.io/github/downloads/kagefortysix/BitChord-Android/total?style=for-the-badge&labelColor=0d1117)](https://github.com/kagefortysix/BitChord-Android/releases)
 
 <br/>
 
-<a href="https://fmhy.net/mobile#youtube-music" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/available/fmhy/cozy.svg" alt="Featured on FMHY" height="55"/></a>
-<a href="https://trendshift.io/repositories/177639?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-177639" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/177639" alt="kushagrasinghx%2FBitChord | Trendshift" width="250" height="55"/></a>
+[**Download**](#download) · [**LAN Connect**](#lan-connect) · [**Features**](#features) · [**Contributing**](#contributing) · [**Credits & Support**](#support) · [**Disclaimer**](#disclaimer)
 
 </div>
+
+> [!NOTE]
+> This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale.
+>
+> **Companion PC builds:** [BitChord Desktop Revived (Kotlin)](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) · [BitChord Desktop (Rust)](https://github.com/kagefortysix/BitChord-Desktop-Rust)
 
 > [!IMPORTANT]
 > BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
@@ -35,6 +34,23 @@
 <div align="center">
 
 <img src="Banner.png" alt="BitChord banner" width="100%" />
+
+<h1><a id="lan-connect"></a>BitChord LAN Connect</h1>
+
+</div>
+
+Control **BitChord Desktop** on your PC directly from your Android phone over local Wi-Fi or a private VPN (such as Tailscale) — audio stays local on your PC while your phone acts as a real-time remote:
+
+- **Automatic Wi-Fi discovery (mDNS)** + **manual IP / Tailscale / `bitchord-connect://` pairing link**.
+- **4–6 digit PIN pairing** (supports custom persistent PINs on PC) with saved per-PC authentication tokens.
+- **Full playback & queue sync** — Play/Pause, Next/Previous, Seek, Queue management, Shuffle, Repeat, hardware volume keys, and seamless playback handoff between phone and PC.
+- **Where to find it in the app:**
+  - **Settings → Connect (LAN Remote)** (right below *Listen Together*)
+  - **Now Playing → Audio Output button → BitChord PC**
+
+---
+
+<div align="center">
 
 <h1><a id="features"></a>Features</h1>
 
@@ -53,6 +69,7 @@
 - **Apple-like lyrics animation** — credit to [binimum](https://github.com/binimum/am-lyrics).
 
 #### Connectivity & Accounts
+- **BitChord LAN Connect** — control BitChord Desktop on your PC over Wi-Fi or Tailscale as a remote speaker.
 - **Sign in with your Google account** for personalized content.
 - **Spotify integration** — connect your account to play your playlists and Liked Songs.
 - **Discord Rich Presence** — in-app login, live track/artist/album and progress.
@@ -89,10 +106,13 @@
 
 <h1><a id="download"></a>Download</h1>
 
-<a href="https://github.com/kushagrasinghx/BitChord/releases" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
+<a href="https://github.com/kagefortysix/BitChord-Android/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
 
-Grab the latest signed APK from the [Releases](https://github.com/kushagrasinghx/BitChord/releases) page. Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
+Grab the latest signed APK from this repository's [**Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) page (Phone universal / `arm64-v8a` / `armeabi-v7a` / `x86_64`, Android TV, and bundled Wear OS). Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
+- **Recommended for most phones:** `BitChord-v*-connect_arm64-v8a.apk` (smaller) or `BitChord-v*-connect.apk` (universal).
+- **Companion PC app (for LAN Connect):** download from [kagefortysix/BitChord-Desktop-Revived Releases](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest).
+- **Migrating from official BitChord?** Back up your library first (`Settings → Backup`) and uninstall the official build before installing this fork (different signing key). Future updates from `kagefortysix/BitChord-Android` install straight over this build.
 
 </div>
 
@@ -102,14 +122,14 @@ Grab the latest signed APK from the [Releases](https://github.com/kushagrasinghx
 
 <h1><a id="contributing"></a>Contributing</h1>
 
-We welcome contributions to BitChord! Please review our [Contributing Guide](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a Pull Request.
+Report fork-specific issues or pull requests on [**kagefortysix/BitChord-Android**](https://github.com/kagefortysix/BitChord-Android/issues). For upstream BitChord development, see [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord).
 
 [**Contributing Guide**](CONTRIBUTING.md) · [**Code of Conduct**](CODE_OF_CONDUCT.md) · [**Maintainers**](MAINTAINERS.md) · [**Additional Docs**](ADDITIONAL.md)
 
 ### Thanks to all contributors ❤
 
-<a href="https://github.com/kushagrasinghx/BitChord/graphs/contributors">
-  <img src="https://raw.githubusercontent.com/kushagrasinghx/BitChord/contributors/contributors.svg" />
+<a href="https://github.com/kagefortysix/BitChord-Android/graphs/contributors">
+  <img src="https://raw.githubusercontent.com/kagefortysix/BitChord-Android/contributors/contributors.svg" />
 </a>
 
 </div>
@@ -118,15 +138,14 @@ We welcome contributions to BitChord! Please review our [Contributing Guide](CON
 
 <div align="center">
 
-<h1><a id="support"></a>Support</h1>
+<h1><a id="support"></a>Credits & Support</h1>
 
-BitChord is free and always will be — if it's earned a spot in your rotation, you can chip in here:
+BitChord was created by [**@kushagrasinghx**](https://github.com/kushagrasinghx) ([upstream repository](https://github.com/kushagrasinghx/BitChord)). BitChord LAN Connect integration in this fork is maintained by [**@kagefortysix**](https://github.com/kagefortysix).
 
-<a href="https://ko-fi.com/kushagrasinghx" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/kofi-singular-alt/cozy.svg" alt="Support me on Ko-fi" height="55"/></a>
-<a href="https://paypal.me/kuxhagrasingh" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/paypal-plural/cozy.svg" alt="Support us on PayPal" height="55"/></a>
+If you'd like to support the original creator of BitChord (`@kushagrasinghx`):
 
-<br/>
-<img src="upi_support.jpg" alt="UPI Support" width="250" />
+<a href="https://ko-fi.com/kushagrasinghx" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/kofi-singular-alt/cozy.svg" alt="Support original author on Ko-fi" height="55"/></a>
+<a href="https://paypal.me/kuxhagrasingh" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/donate/paypal-plural/cozy.svg" alt="Support original author on PayPal" height="55"/></a>
 
 </div>
 
