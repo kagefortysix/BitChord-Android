@@ -30,6 +30,9 @@
 > - **Legacy Kotlin fork:** [kagefortysix/BitChord-Desktop-Revived](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest)
 
 > [!IMPORTANT]
+> **Requires a compatible PC build for LAN Connect:** To control your PC from this Android APK, your PC must also run a BitChord Desktop build that supports **LAN Connect** (official [**Bntagaaa/BitChord-Desktop-Revived `v1.10.2+`**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) or [**kagefortysix/BitChord-Desktop-Rust `v2.0.2-connect`**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest)). Older PC builds without LAN Connect will not appear or pair.
+
+> [!IMPORTANT]
 > BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
 
 ---
