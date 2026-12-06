@@ -24,7 +24,9 @@
 > [!NOTE]
 > This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale.
 >
-> **Companion PC builds:** [BitChord Desktop Revived (Kotlin)](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) · [BitChord Desktop (Rust)](https://github.com/kagefortysix/BitChord-Desktop-Rust)
+> **Companion PC builds (LAN Connect supported):**
+> - **Official Desktop Revived (`v1.10.2+`):** [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) *(recommended — LAN Connect merged upstream)*
+> - **Personal forks:** [BitChord Desktop Revived (Kotlin)](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) · [BitChord Desktop (Rust)](https://github.com/kagefortysix/BitChord-Desktop-Rust)
 
 > [!IMPORTANT]
 > BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
@@ -111,7 +113,9 @@ Control **BitChord Desktop** on your PC directly from your Android phone over lo
 Grab the latest signed APK from this repository's [**Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) page (Phone universal / `arm64-v8a` / `armeabi-v7a` / `x86_64`, Android TV, and bundled Wear OS). Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
 - **Recommended for most phones:** `BitChord-v*-connect_arm64-v8a.apk` (smaller) or `BitChord-v*-connect.apk` (universal).
-- **Companion PC app (for LAN Connect):** download from [kagefortysix/BitChord-Desktop-Revived Releases](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest).
+- **Companion PC app (for LAN Connect):**
+  - Official [**Bntagaaa/BitChord-Desktop-Revived Releases**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`, includes LAN Connect natively)
+  - Or fork builds: [kagefortysix/BitChord-Desktop-Revived](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) · [kagefortysix/BitChord-Desktop-Rust](https://github.com/kagefortysix/BitChord-Desktop-Rust)
 - **Migrating from official BitChord?** Back up your library first (`Settings → Backup`) and uninstall the official build before installing this fork (different signing key). Future updates from `kagefortysix/BitChord-Android` install straight over this build.
 
 </div>
