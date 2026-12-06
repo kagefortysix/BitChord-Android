@@ -25,8 +25,9 @@
 > This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale.
 >
 > **Companion PC builds (LAN Connect supported):**
-> - **Official Desktop Revived (`v1.10.2+`):** [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) *(recommended — LAN Connect merged upstream)*
-> - **Personal forks:** [BitChord Desktop Revived (Kotlin)](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) · [BitChord Desktop (Rust)](https://github.com/kagefortysix/BitChord-Desktop-Rust)
+> - **Official Desktop Revived (Kotlin, `v1.10.2+`):** [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) *(recommended — LAN Connect merged upstream, latest `v1.10.3`)*
+> - **Native Rust Desktop (`v2.0.2-connect`):** [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) *(Windows, Linux & macOS)*
+> - **Legacy Kotlin fork:** [kagefortysix/BitChord-Desktop-Revived](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest)
 
 > [!IMPORTANT]
 > BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
@@ -114,8 +115,9 @@ Grab the latest signed APK from this repository's [**Releases**](https://github.
 
 - **Recommended for most phones:** `BitChord-v*-connect_arm64-v8a.apk` (smaller) or `BitChord-v*-connect.apk` (universal).
 - **Companion PC app (for LAN Connect):**
-  - Official [**Bntagaaa/BitChord-Desktop-Revived Releases**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`, includes LAN Connect natively)
-  - Or fork builds: [kagefortysix/BitChord-Desktop-Revived](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) · [kagefortysix/BitChord-Desktop-Rust](https://github.com/kagefortysix/BitChord-Desktop-Rust)
+  - Official [**Bntagaaa/BitChord-Desktop-Revived Releases**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+` / `v1.10.3`, includes LAN Connect natively)
+  - Native Rust build: [**kagefortysix/BitChord-Desktop-Rust Releases**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`, Windows / Linux / macOS)
+  - Legacy Kotlin fork: [kagefortysix/BitChord-Desktop-Revived](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest)
 - **Migrating from official BitChord?** Back up your library first (`Settings → Backup`) and uninstall the official build before installing this fork (different signing key). Future updates from `kagefortysix/BitChord-Android` install straight over this build.
 
 </div>
