@@ -173,7 +173,7 @@ android {
             applicationId = "com.music.bitchord.connect.tv"
             manifestPlaceholders["appLabel"] = "BitChord TV Connect"
             resValue("string", "app_name", "BitChord TV Connect")
-            buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChordTVConnect-\"")
+            buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChordTVClone-\"")
         }
     }
 

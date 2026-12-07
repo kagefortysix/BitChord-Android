@@ -155,7 +155,7 @@ android {
             applicationId = "com.music.bitchord.connect"
             manifestPlaceholders["appLabel"] = "BitChord Connect"
             resValue("string", "app_name", "BitChord Connect")
-            buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChordConnect-\"")
+            buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChordClone-\"")
         }
     }
 

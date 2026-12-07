@@ -118,7 +118,7 @@ Control **BitChord Desktop** on your PC directly from your Android phone over lo
 Grab the latest signed APK from this repository's [**Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) page (Phone universal / `arm64-v8a` / `armeabi-v7a` / `x86_64`, Android TV, and bundled Wear OS). Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
 - **Two package variants are provided in every release** (each with its own independent in-app auto-updater & Wear OS companion):
-  - **Side-by-side (`com.music.bitchord.connect`, app name `BitChord Connect`) — Recommended if you keep official BitChord installed:** `BitChordConnect-v*-connect_arm64-v8a.apk` or `BitChordConnect-v*-connect.apk` (universal). Installs alongside official BitChord **without uninstalling it**. (TV side-by-side: `BitChordTVConnect-v*-connect*.apk`.)
+  - **Clone / Side-by-side (`com.music.bitchord.connect`, app name `BitChord Connect`) — Recommended if you keep official BitChord installed:** `BitChordClone-v*-connect_arm64-v8a.apk` or `BitChordClone-v*-connect.apk` (universal). Installs alongside official BitChord **without uninstalling it**. (TV clone: `BitChordTVClone-v*-connect*.apk`.)
   - **Standard package (`com.music.bitchord`, app name `BitChord`):** `BitChord-v*-connect_arm64-v8a.apk` or `BitChord-v*-connect.apk` (universal). Updates existing `kagefortysix/BitChord-Android` installs in place (replaces official BitChord — back up via `Settings → Backup` first if switching).
 - **Companion PC app (for LAN Connect):**
   - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`)
