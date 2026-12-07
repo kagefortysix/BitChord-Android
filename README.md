@@ -22,11 +22,11 @@
 </div>
 
 > [!NOTE]
-> This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale.
+> This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale (upstream PR: [**kushagrasinghx/BitChord#2003**](https://github.com/kushagrasinghx/BitChord/pull/2003)).
 >
 > **Companion PC builds (LAN Connect supported):**
-> - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`)
-> - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+`)
+> - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+` · [PR #220](https://github.com/Bntagaaa/BitChord-Desktop-Revived/pull/220) merged ✅)
+> - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+` · [PR #85](https://github.com/LoserDenji/Bitchord-Desktop-Revived/pull/85) merged ✅)
 > - [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) (`v1.10.1-connect`)
 > - [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`)
 
