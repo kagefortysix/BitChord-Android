@@ -141,11 +141,21 @@ android {
         create("dev") {
             dimension = "env"
             applicationId = "com.dev.bitchord"
+            manifestPlaceholders["appLabel"] = "BitChord Dev"
             resValue("string", "app_name", "BitChord Dev")
         }
         create("prod") {
             dimension = "env"
             // Matches defaultConfig — this is the package already shipped/installed.
+            manifestPlaceholders["appLabel"] = "BitChord"
+        }
+        create("connect") {
+            dimension = "env"
+            // Separate package id so users can install alongside official BitChord.
+            applicationId = "com.music.bitchord.connect"
+            manifestPlaceholders["appLabel"] = "BitChord Connect"
+            resValue("string", "app_name", "BitChord Connect")
+            buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChordConnect-\"")
         }
     }
 

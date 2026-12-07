@@ -65,8 +65,14 @@ class UpdateAssetSelectionTest {
         val connectRelease = Json.parseToJsonElement(
             """
             {"assets":[
-              {"name":"BitChord-v1.10.1-connect.apk","browser_download_url":"https://x/universal","state":"uploaded","digest":"sha256:${"a".repeat(64)}","size":100},
-              {"name":"BitChord-v1.10.1-connect_arm64-v8a.apk","browser_download_url":"https://x/arm64","state":"uploaded","digest":"sha256:${"b".repeat(64)}","size":70}
+              {"name":"BitChord-v1.10.1-connect.apk","browser_download_url":"https://x/prod-uni","state":"uploaded","digest":"sha256:${"a".repeat(64)}","size":100},
+              {"name":"BitChord-v1.10.1-connect_arm64-v8a.apk","browser_download_url":"https://x/prod-arm64","state":"uploaded","digest":"sha256:${"b".repeat(64)}","size":70},
+              {"name":"BitChordConnect-v1.10.1-connect.apk","browser_download_url":"https://x/sxs-uni","state":"uploaded","digest":"sha256:${"c".repeat(64)}","size":101},
+              {"name":"BitChordConnect-v1.10.1-connect_arm64-v8a.apk","browser_download_url":"https://x/sxs-arm64","state":"uploaded","digest":"sha256:${"d".repeat(64)}","size":71},
+              {"name":"BitChordTV-v1.10.1-connect.apk","browser_download_url":"https://x/tv-uni","state":"uploaded","digest":"sha256:${"e".repeat(64)}","size":90},
+              {"name":"BitChordTV-v1.10.1-connect_arm64-v8a.apk","browser_download_url":"https://x/tv-arm64","state":"uploaded","digest":"sha256:${"f".repeat(64)}","size":65},
+              {"name":"BitChordTVConnect-v1.10.1-connect.apk","browser_download_url":"https://x/tv-sxs-uni","state":"uploaded","digest":"sha256:${"1".repeat(64)}","size":91},
+              {"name":"BitChordTVConnect-v1.10.1-connect_arm64-v8a.apk","browser_download_url":"https://x/tv-sxs-arm64","state":"uploaded","digest":"sha256:${"2".repeat(64)}","size":66}
             ]}
             """.trimIndent(),
         ).jsonObject
@@ -77,6 +83,22 @@ class UpdateAssetSelectionTest {
         assertEquals(
             "BitChord-v1.10.1-connect.apk",
             AppUpdateChecker.selectUpdateApk(connectRelease, listOf("x86_64"), "BitChord-")?.name,
+        )
+        assertEquals(
+            "BitChordConnect-v1.10.1-connect_arm64-v8a.apk",
+            AppUpdateChecker.selectUpdateApk(connectRelease, listOf("arm64-v8a"), "BitChordConnect-")?.name,
+        )
+        assertEquals(
+            "BitChordConnect-v1.10.1-connect.apk",
+            AppUpdateChecker.selectUpdateApk(connectRelease, listOf("x86_64"), "BitChordConnect-")?.name,
+        )
+        assertEquals(
+            "BitChordTV-v1.10.1-connect_arm64-v8a.apk",
+            AppUpdateChecker.selectUpdateApk(connectRelease, listOf("arm64-v8a"), "BitChordTV-")?.name,
+        )
+        assertEquals(
+            "BitChordTVConnect-v1.10.1-connect_arm64-v8a.apk",
+            AppUpdateChecker.selectUpdateApk(connectRelease, listOf("arm64-v8a"), "BitChordTVConnect-")?.name,
         )
     }
 }

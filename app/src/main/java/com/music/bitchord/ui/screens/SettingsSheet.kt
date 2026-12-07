@@ -1975,6 +1975,10 @@ fun SettingsScreen(
                 withLink(LinkAnnotation.Url("https://bitchord.kushagrasingh.in/", linkStyles)) {
                     append("Website")
                 }
+                append("\n")
+                withLink(LinkAnnotation.Url("https://github.com/kagefortysix/BitChord-Android", linkStyles)) {
+                    append("Fork: kagefortysix/BitChord-Android")
+                }
                 append("\n~YouTube Music & Listen Together Backend")
             },
             style = MaterialTheme.typography.labelSmall,

@@ -1215,10 +1215,11 @@ fun TvAboutDialog(onDismiss: () -> Unit) {
         Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
             TvListRow(title = "Kushagra Singh", value = "Creator", enabled = false, onClick = {})
             TvListRow(title = "Nithyanantha", value = "TV App", enabled = false, onClick = {})
+            TvListRow(title = "@kagefortysix", value = "LAN Connect Fork", enabled = false, onClick = {})
         }
         Spacer(modifier = Modifier.height(14.dp))
         Text(
-            text = "Free software under the GNU GPL v3. Not affiliated with YouTube or Google.",
+            text = "github.com/kagefortysix/BitChord-Android\nFree software under the GNU GPL v3. Not affiliated with YouTube or Google.",
             style = TvType.Caption,
             color = TvGlass.TextTertiary,
             textAlign = TextAlign.Center,

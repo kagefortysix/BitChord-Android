@@ -54,11 +54,19 @@ android {
         create("dev") {
             dimension = "env"
             applicationId = "com.dev.bitchord"
+            manifestPlaceholders["appLabel"] = "BitChord Dev"
             resValue("string", "app_name", "BitChord Dev")
         }
         create("prod") {
             dimension = "env"
+            manifestPlaceholders["appLabel"] = "BitChord"
             resValue("string", "app_name", "BitChord")
+        }
+        create("connect") {
+            dimension = "env"
+            applicationId = "com.music.bitchord.connect"
+            manifestPlaceholders["appLabel"] = "BitChord Connect"
+            resValue("string", "app_name", "BitChord Connect")
         }
     }
 

@@ -117,13 +117,14 @@ Control **BitChord Desktop** on your PC directly from your Android phone over lo
 
 Grab the latest signed APK from this repository's [**Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) page (Phone universal / `arm64-v8a` / `armeabi-v7a` / `x86_64`, Android TV, and bundled Wear OS). Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
 
-- **Recommended for most phones:** `BitChord-v*-connect_arm64-v8a.apk` (smaller) or `BitChord-v*-connect.apk` (universal).
+- **Two package variants are provided in every release** (each with its own independent in-app auto-updater & Wear OS companion):
+  - **Side-by-side (`com.music.bitchord.connect`, app name `BitChord Connect`) — Recommended if you keep official BitChord installed:** `BitChordConnect-v*-connect_arm64-v8a.apk` or `BitChordConnect-v*-connect.apk` (universal). Installs alongside official BitChord **without uninstalling it**. (TV side-by-side: `BitChordTVConnect-v*-connect*.apk`.)
+  - **Standard package (`com.music.bitchord`, app name `BitChord`):** `BitChord-v*-connect_arm64-v8a.apk` or `BitChord-v*-connect.apk` (universal). Updates existing `kagefortysix/BitChord-Android` installs in place (replaces official BitChord — back up via `Settings → Backup` first if switching).
 - **Companion PC app (for LAN Connect):**
   - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`)
   - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+`)
   - [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) (`v1.10.1-connect`)
   - [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`)
-- **Migrating from official BitChord?** Back up your library first (`Settings → Backup`) and uninstall the official build before installing this fork (different signing key). Future updates from `kagefortysix/BitChord-Android` install straight over this build.
 
 </div>
 

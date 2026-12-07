@@ -90,8 +90,8 @@ android {
         // Haze falls back to a translucent scrim below that.
         minSdk = 26
         targetSdk = 36
-        versionCode = 43
-        versionName = "1.10.1"
+        versionCode = rootProject.extra["bitchordVersionCode"] as Int
+        versionName = rootProject.extra["bitchordVersionName"] as String
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -159,11 +159,21 @@ android {
         create("dev") {
             dimension = "env"
             applicationId = "com.dev.bitchord.tv"
+            manifestPlaceholders["appLabel"] = "BitChord TV Dev"
             resValue("string", "app_name", "BitChord TV")
         }
         create("prod") {
             dimension = "env"
+            manifestPlaceholders["appLabel"] = "BitChord TV"
             resValue("string", "app_name", "BitChord TV")
+        }
+        create("connect") {
+            dimension = "env"
+            // Separate package id so TV users can install alongside official BitChord TV.
+            applicationId = "com.music.bitchord.connect.tv"
+            manifestPlaceholders["appLabel"] = "BitChord TV Connect"
+            resValue("string", "app_name", "BitChord TV Connect")
+            buildConfigField("String", "UPDATE_APK_PREFIX", "\"BitChordTVConnect-\"")
         }
     }
 
