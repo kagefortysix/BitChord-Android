@@ -26,11 +26,12 @@
 >
 > **Companion PC builds (LAN Connect supported):**
 > - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`)
+> - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+`)
 > - [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) (`v1.10.1-connect`)
 > - [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`)
 
 > [!IMPORTANT]
-> **Requires a compatible PC build for LAN Connect:** To control your PC from this Android APK, your PC must also run a BitChord Desktop build with **LAN Connect** support ([**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest), [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest), or [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest)). Older PC builds without LAN Connect will not appear or pair.
+> **Requires a compatible PC build for LAN Connect:** To control your PC from this Android APK, your PC must also run a BitChord Desktop build with **LAN Connect** support ([**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest), [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases), [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest), or [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest)). Older PC builds without LAN Connect will not appear or pair.
 
 > [!IMPORTANT]
 > BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
@@ -119,6 +120,7 @@ Grab the latest signed APK from this repository's [**Releases**](https://github.
 - **Recommended for most phones:** `BitChord-v*-connect_arm64-v8a.apk` (smaller) or `BitChord-v*-connect.apk` (universal).
 - **Companion PC app (for LAN Connect):**
   - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`)
+  - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+`)
   - [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) (`v1.10.1-connect`)
   - [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`)
 - **Migrating from official BitChord?** Back up your library first (`Settings → Backup`) and uninstall the official build before installing this fork (different signing key). Future updates from `kagefortysix/BitChord-Android` install straight over this build.
