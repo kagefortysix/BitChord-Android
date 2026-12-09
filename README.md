@@ -22,16 +22,17 @@
 </div>
 
 > [!NOTE]
-> This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale (upstream PR: [**kushagrasinghx/BitChord#2003**](https://github.com/kushagrasinghx/BitChord/pull/2003)).
+> This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale (upstream Android PR: [**kushagrasinghx/BitChord#2003**](https://github.com/kushagrasinghx/BitChord/pull/2003) · Official Electron Desktop PR: [**kushagrasinghx/BitChord#2292**](https://github.com/kushagrasinghx/BitChord/pull/2292)).
 >
 > **Companion PC builds (LAN Connect supported):**
+> - [**kushagrasinghx/BitChord** (Official Electron Desktop)](https://github.com/kushagrasinghx/BitChord/pull/2292) ([PR #2292](https://github.com/kushagrasinghx/BitChord/pull/2292) — open upstream PR)
 > - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+` · [PR #220](https://github.com/Bntagaaa/BitChord-Desktop-Revived/pull/220) merged ✅)
 > - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+` · [PR #85](https://github.com/LoserDenji/Bitchord-Desktop-Revived/pull/85) merged ✅)
 > - [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) (`v1.10.1-connect`)
 > - [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`)
 
 > [!IMPORTANT]
-> **Requires a compatible PC build for LAN Connect:** To control your PC from this Android APK, your PC must also run a BitChord Desktop build with **LAN Connect** support ([**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest), [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases), [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest), or [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest)). Older PC builds without LAN Connect will not appear or pair.
+> **Requires a compatible PC build for LAN Connect:** To control your PC from this Android APK, your PC must also run a BitChord Desktop build with **LAN Connect** support ([**Official Electron Desktop PR #2292**](https://github.com/kushagrasinghx/BitChord/pull/2292), [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest), [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases), [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest), or [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest)). Older PC builds without LAN Connect will not appear or pair.
 
 > [!IMPORTANT]
 > BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
