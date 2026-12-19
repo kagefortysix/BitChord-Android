@@ -21,17 +21,19 @@
 
 </div>
 
-> [!NOTE]
-> This is a fork of [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord) maintained by [@kagefortysix](https://github.com/kagefortysix) with **BitChord LAN Connect** added for Spotify Connect-style remote playback control of BitChord Desktop over local Wi-Fi or Tailscale (upstream Android PR: [**kushagrasinghx/BitChord#2003**](https://github.com/kushagrasinghx/BitChord/pull/2003) · Official Electron Desktop PR: [**kushagrasinghx/BitChord#2292**](https://github.com/kushagrasinghx/BitChord/pull/2292)).
+> [!WARNING]
+> **Official BitChord Now Has Built-in Connect (`v1.11+`) — No Further Updates Planned:** The main upstream repository [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord/releases/latest) (`v1.11+`) now includes its own native **BitChord Connect** feature out of the box (using the official Connect v1.11 protocol, which is also supported by [**TeamBitChord/BitChord-PC**](https://github.com/TeamBitChord/BitChord-PC) and [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) via [PR #152](https://github.com/LoserDenji/Bitchord-Desktop-Revived/pull/152)).
 >
-> **Companion PC builds (LAN Connect supported):**
-> - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+` · [PR #220](https://github.com/Bntagaaa/BitChord-Desktop-Revived/pull/220) merged ✅)
-> - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+` · [PR #85](https://github.com/LoserDenji/Bitchord-Desktop-Revived/pull/85) merged ✅)
+> Because remote PC control is now available directly in the official app, **this fork will likely not receive further updates** — please download future releases directly from [**kushagrasinghx/BitChord**](https://github.com/kushagrasinghx/BitChord/releases/latest).
+
+> [!NOTE]
+> **Legacy fork archive:** This fork by [@kagefortysix](https://github.com/kagefortysix) implemented an earlier custom **BitChord LAN Connect** protocol over local Wi-Fi / Tailscale before official BitChord `v1.11` introduced native Connect.
+>
+> **Legacy companion PC builds (for this fork's older custom LAN Connect protocol only):**
+> - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+` · [PR #220](https://github.com/Bntagaaa/BitChord-Desktop-Revived/pull/220))
+> - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3` only — newer `v2.0.4-nightly+` / [PR #152](https://github.com/LoserDenji/Bitchord-Desktop-Revived/pull/152) uses official upstream **kushagrasinghx/BitChord `v1.11+`**)
 > - [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) (`v1.10.1-connect`)
 > - [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`)
-
-> [!IMPORTANT]
-> **Requires a compatible PC build for LAN Connect:** To control your PC from this Android APK, your PC must also run a BitChord Desktop build with **LAN Connect** support ([**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest), [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases), [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest), or [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest)). Older PC builds without LAN Connect will not appear or pair.
 
 > [!IMPORTANT]
 > BitChord is not affiliated with, endorsed by, or connected to YouTube or Google in any way. Use it at your own discretion.
@@ -113,16 +115,18 @@ Control **BitChord Desktop** on your PC directly from your Android phone over lo
 
 <h1><a id="download"></a>Download</h1>
 
-<a href="https://github.com/kagefortysix/BitChord-Android/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download for Android" height="55"/></a>
+<a href="https://github.com/kushagrasinghx/BitChord/releases/latest" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/JMcrafter26/badges@main/src/assets/supported/android/cozy.svg" alt="Download Official BitChord for Android" height="55"/></a>
 
-Grab the latest signed APK from this repository's [**Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) page (Phone universal / `arm64-v8a` / `armeabi-v7a` / `x86_64`, Android TV, and bundled Wear OS). Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
+**Recommended:** Download the official [**kushagrasinghx/BitChord (`v1.11+`)**](https://github.com/kushagrasinghx/BitChord/releases/latest) APK, which now has built-in **BitChord Connect** support for [**TeamBitChord/BitChord-PC**](https://github.com/TeamBitChord/BitChord-PC) and [**LoserDenji/Bitchord-Desktop-Revived (`v2.0.4-nightly+`)**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases).
 
-- **Two package variants are provided in every release** (each with its own independent in-app auto-updater & Wear OS companion):
+If you still need this fork's archived legacy LAN Connect APKs (for older PC builds such as `Bntagaaa/BitChord-Desktop-Revived v1.10.2+`), grab them from this repository's [**Releases**](https://github.com/kagefortysix/BitChord-Android/releases/latest) page (Phone universal / `arm64-v8a` / `armeabi-v7a` / `x86_64`, Android TV, and bundled Wear OS). Sideloading requires enabling "Install unknown apps" for whichever app you download it with.
+
+- **Two package variants are provided in every legacy release** (each with its own independent in-app auto-updater & Wear OS companion):
   - **Clone / Side-by-side (`com.music.bitchord.connect`, app name `BitChord Connect`) — Recommended if you keep official BitChord installed:** `BitChordClone-v*-connect_arm64-v8a.apk` or `BitChordClone-v*-connect.apk` (universal). Installs alongside official BitChord **without uninstalling it**. (TV clone: `BitChordTVClone-v*-connect*.apk`.)
   - **Standard package (`com.music.bitchord`, app name `BitChord`):** `BitChord-v*-connect_arm64-v8a.apk` or `BitChord-v*-connect.apk` (universal). Updates existing `kagefortysix/BitChord-Android` installs in place (replaces official BitChord — back up via `Settings → Backup` first if switching).
-- **Companion PC app (for LAN Connect):**
+- **Legacy companion PC apps (for this fork's older custom LAN Connect protocol):**
   - [**Bntagaaa/BitChord-Desktop-Revived**](https://github.com/Bntagaaa/BitChord-Desktop-Revived/releases/latest) (`v1.10.2+`)
-  - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3-nightly.20261207+` / `v2.0.3+`)
+  - [**LoserDenji/Bitchord-Desktop-Revived**](https://github.com/LoserDenji/Bitchord-Desktop-Revived/releases) (`v2.0.3` only)
   - [**kagefortysix/BitChord-Desktop-Revived**](https://github.com/kagefortysix/BitChord-Desktop-Revived/releases/latest) (`v1.10.1-connect`)
   - [**kagefortysix/BitChord-Desktop-Rust**](https://github.com/kagefortysix/BitChord-Desktop-Rust/releases/latest) (`v2.0.2-connect`)
 
